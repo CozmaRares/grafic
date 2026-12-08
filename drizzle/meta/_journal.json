@@ -1,13 +1,20 @@
 {
-    "version": "7",
-    "dialect": "sqlite",
-    "entries": [
-        {
-            "idx": 0,
-            "version": "6",
-            "when": 1784385126799,
-            "tag": "0000_milky_blizzard",
-            "breakpoints": true
-        }
-    ]
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1784385126799,
+      "tag": "0000_milky_blizzard",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1796723425214,
+      "tag": "0001_remove_third_easter_day",
+      "breakpoints": true
+    }
+  ]
 }

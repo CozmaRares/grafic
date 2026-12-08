@@ -28,7 +28,6 @@ const variableLegalHolidayDefinitions = [
     { name: "Vinerea Mare" },
     { name: "Prima zi de Paște" },
     { name: "A doua zi de Paște" },
-    { name: "A treia zi de Paște" },
     { name: "Prima zi de Rusalii" },
     { name: "A doua zi de Rusalii" },
 ];

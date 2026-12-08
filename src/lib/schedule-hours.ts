@@ -209,6 +209,7 @@ function resolveShiftDefinition(
         }
 
         return {
+            effectiveHours: definition.effectiveHours,
             interval: {
                 endHour: functionDefinition.endHour,
                 startHour: functionDefinition.startHour,

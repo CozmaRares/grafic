@@ -79,11 +79,12 @@ type IntervalShiftDefinition = (
     effectiveHours?: never;
 };
 
-type ZeroEffectiveShiftDefinition = {
-    workedHours: number;
+type ZeroEffectiveShiftDefinition = (
+    | { workedHours: number; intervalByFunction?: never }
+    | IntervalShiftDefinitionByFunctionMultiple
+) & {
     effectiveHours: 0;
     interval?: never;
-    intervalByFunction?: never;
 };
 
 export type ScheduleShiftDefinition =
@@ -208,23 +209,203 @@ export const SCHEDULE_SHIFT_DEFINITIONS: Record<
         },
     },
     C: {
-        workedHours: 8,
+        intervalByFunction: {
+            Medic: {
+                workedHours: 7,
+                startHour: 7,
+                endHour: 14,
+            },
+            "Medic Gardă": {
+                workedHours: 7,
+                startHour: 7,
+                endHour: 14,
+            },
+            "As. Șef": {
+                workedHours: 8,
+                startHour: 7,
+                endHour: 15,
+            },
+            "As. Medical": {
+                workedHours: 8,
+                startHour: 7,
+                endHour: 15,
+            },
+            Infirmier: {
+                workedHours: 8,
+                startHour: 7,
+                endHour: 15,
+            },
+            "Îngr. Curățenie": {
+                workedHours: 8,
+                startHour: 7,
+                endHour: 15,
+            },
+            "Registrator Medical": {
+                workedHours: 8,
+                startHour: 7,
+                endHour: 15,
+            },
+        },
         effectiveHours: 0,
     },
     B: {
-        workedHours: 8,
+        intervalByFunction: {
+            Medic: {
+                workedHours: 7,
+                startHour: 7,
+                endHour: 14,
+            },
+            "Medic Gardă": {
+                workedHours: 7,
+                startHour: 7,
+                endHour: 14,
+            },
+            "As. Șef": {
+                workedHours: 8,
+                startHour: 7,
+                endHour: 15,
+            },
+            "As. Medical": {
+                workedHours: 8,
+                startHour: 7,
+                endHour: 15,
+            },
+            Infirmier: {
+                workedHours: 8,
+                startHour: 7,
+                endHour: 15,
+            },
+            "Îngr. Curățenie": {
+                workedHours: 8,
+                startHour: 7,
+                endHour: 15,
+            },
+            "Registrator Medical": {
+                workedHours: 8,
+                startHour: 7,
+                endHour: 15,
+            },
+        },
         effectiveHours: 0,
     },
     CE: {
-        workedHours: 8,
+        intervalByFunction: {
+            Medic: {
+                workedHours: 7,
+                startHour: 7,
+                endHour: 14,
+            },
+            "Medic Gardă": {
+                workedHours: 7,
+                startHour: 7,
+                endHour: 14,
+            },
+            "As. Șef": {
+                workedHours: 8,
+                startHour: 7,
+                endHour: 15,
+            },
+            "As. Medical": {
+                workedHours: 8,
+                startHour: 7,
+                endHour: 15,
+            },
+            Infirmier: {
+                workedHours: 8,
+                startHour: 7,
+                endHour: 15,
+            },
+            "Îngr. Curățenie": {
+                workedHours: 8,
+                startHour: 7,
+                endHour: 15,
+            },
+            "Registrator Medical": {
+                workedHours: 8,
+                startHour: 7,
+                endHour: 15,
+            },
+        },
         effectiveHours: 0,
     },
     CF: {
-        workedHours: 8,
+        intervalByFunction: {
+            Medic: {
+                workedHours: 7,
+                startHour: 7,
+                endHour: 14,
+            },
+            "Medic Gardă": {
+                workedHours: 7,
+                startHour: 7,
+                endHour: 14,
+            },
+            "As. Șef": {
+                workedHours: 8,
+                startHour: 7,
+                endHour: 15,
+            },
+            "As. Medical": {
+                workedHours: 8,
+                startHour: 7,
+                endHour: 15,
+            },
+            Infirmier: {
+                workedHours: 8,
+                startHour: 7,
+                endHour: 15,
+            },
+            "Îngr. Curățenie": {
+                workedHours: 8,
+                startHour: 7,
+                endHour: 15,
+            },
+            "Registrator Medical": {
+                workedHours: 8,
+                startHour: 7,
+                endHour: 15,
+            },
+        },
         effectiveHours: 0,
     },
     ZS: {
-        workedHours: 8,
+        intervalByFunction: {
+            Medic: {
+                workedHours: 7,
+                startHour: 7,
+                endHour: 14,
+            },
+            "Medic Gardă": {
+                workedHours: 7,
+                startHour: 7,
+                endHour: 14,
+            },
+            "As. Șef": {
+                workedHours: 8,
+                startHour: 7,
+                endHour: 15,
+            },
+            "As. Medical": {
+                workedHours: 8,
+                startHour: 7,
+                endHour: 15,
+            },
+            Infirmier: {
+                workedHours: 8,
+                startHour: 7,
+                endHour: 15,
+            },
+            "Îngr. Curățenie": {
+                workedHours: 8,
+                startHour: 7,
+                endHour: 15,
+            },
+            "Registrator Medical": {
+                workedHours: 8,
+                startHour: 7,
+                endHour: 15,
+            },
+        },
         effectiveHours: 0,
     },
     "=": {
